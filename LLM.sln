@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "github-issue-analyzer", "github-issue-analyzer", "{0CC366CF-6C37-C922-F2A7-01AEF56C41FA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A5FA69BB-D21B-96E4-CD27-74DD7CC81F63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GithubIssueAnalyzer.Api", "github-issue-analyzer\src\GithubIssueAnalyzer.Api\GithubIssueAnalyzer.Api.csproj", "{AD1271B2-B82A-67C7-3580-5124DC1D1DD1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{B49065C7-BBF1-E38E-B5E6-888F71A22E97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GithubIssueAnalyzer.Tests", "github-issue-analyzer\tests\GithubIssueAnalyzer.Tests\GithubIssueAnalyzer.Tests.csproj", "{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD1271B2-B82A-67C7-3580-5124DC1D1DD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD1271B2-B82A-67C7-3580-5124DC1D1DD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD1271B2-B82A-67C7-3580-5124DC1D1DD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD1271B2-B82A-67C7-3580-5124DC1D1DD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A5FA69BB-D21B-96E4-CD27-74DD7CC81F63} = {0CC366CF-6C37-C922-F2A7-01AEF56C41FA}
+		{AD1271B2-B82A-67C7-3580-5124DC1D1DD1} = {A5FA69BB-D21B-96E4-CD27-74DD7CC81F63}
+		{B49065C7-BBF1-E38E-B5E6-888F71A22E97} = {0CC366CF-6C37-C922-F2A7-01AEF56C41FA}
+		{9CF779EB-CB4D-8C8E-4276-6F88CD0665EE} = {B49065C7-BBF1-E38E-B5E6-888F71A22E97}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E138AAB5-08A2-47EE-ABA4-623A4D490EF6}
+	EndGlobalSection
+EndGlobal
